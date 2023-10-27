@@ -1,0 +1,2 @@
+Welcome to the RestaurantManagement wiki!
+First image is the login screen. Second image is the dashboard. Certain roles won’t see all of those things but that’s what the dashboard would look like for the owner/managers. Third screen is the POS system. On the side is the categories of foods and on the top is how you place the order. You go to new order-> add all the food-> then either click dine in or to-go or bar tab. To get someone’s payment you go to the bill list and select the bill and the receipt pulls up and click checkout to enter all the payment info.
